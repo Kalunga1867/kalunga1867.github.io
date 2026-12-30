@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kalunga1867.twa",
+      "sha256_cert_fingerprints": [
+        "B3:AA:D0:5B:86:0A:D5:68:1E:30:F4:E7:7C:A3:86:55:D7:4D:95:B8:CC:F4:7C:71:4B:05:82:F7:8A:CF:50:A1"
+      ]
+    }
+  }
+]
